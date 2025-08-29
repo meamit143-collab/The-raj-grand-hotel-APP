@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking</title>
+  
+  <!-- Manifest for PWA -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#007bff">
+  
+  <!-- Basic Style -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #007bff; color: white; padding: 20px; text-align: center; }
+    section { padding: 20px; }
+    footer { text-align: center; padding: 10px; background: #f1f1f1; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Our Hotel</h1>
+    <p>AC & Non-AC Rooms Available</p>
+  </header>
+
+  <section>
+    <h2>Facilities</h2>
+    <ul>
+      <li>24/7 Room Service</li>
+      <li>Free Wi-Fi</li>
+      <li>Parking Available</li>
+      <li>Hot Water</li>
+      <li>Restaurant</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Gallery</h2>
+    <img src="https://via.placeholder.com/300" alt="Room 1">
+    <img src="https://via.placeholder.com/300" alt="Room 2">
+  </section>
+
+  <footer>
+    <p>Design by YRAV Shrivastava</p>
+  </footer>
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/service-worker.js");
+    }
+  </script>
+</body>
+</html>
